@@ -1,0 +1,6 @@
+Final analytics correction applied.
+- Financial year and calendar year dropdowns now use correct values.
+- Annual summary now counts lactations completed from dryDate in selected FY.
+- Avg TLMY, SLMY, LL, PY now come from computed lactation metrics.
+- AFC now appears from first calvings in selected FY.
+- Service Period, Dry Period, and Calving Interval now appear for later calvings.
